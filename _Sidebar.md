@@ -7,7 +7,7 @@
 # [[개발자 가이드|개발자 가이드]]
 
 
-### [[시작하기|시작하기]]
+### 시작하기
 
 -  [[Installation|Installation]]
 
@@ -18,7 +18,7 @@
 -  [[주요 문서 및 url|주요 문서 및 url]]
 
 
-### [[Component & State|Component & State]]
+### Component & State
 
 -  [[Component|Componenet]]
 
@@ -27,7 +27,7 @@
 -  [[SSE]]
 
 
-### [[추가 개발이 필요한 부분]]
+### 추가 개발이 필요한 부분
 
 -  [[아키텍처|아키텍처]]
 
