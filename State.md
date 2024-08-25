@@ -16,21 +16,6 @@
 
 [https://velog.io/@hyeon9782/우아콘-2023-프론트엔드-상태관리-실전-편-with-React-Query-Zustand](https://velog.io/@hyeon9782/%EC%9A%B0%EC%95%84%EC%BD%98-2023-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC-%EC%8B%A4%EC%A0%84-%ED%8E%B8-with-React-Query-Zustand)
 
-# User (적용 X)
-
-- userId
-- username
-- password
-- email
-- isAdmin
-- token: reload 시 초기화되지 않도록 web storage에 저장해야 합니다. 현재는 session storage에 저장하고 있습니다.
-
-# session (적용 X)
-
-- sessionId
-- sessionName
-- date
-
 # attend
 
 - userId
@@ -46,3 +31,21 @@
 - data
 - loading
 - error
+
+# 적용하려고 했으나 적용하지 않았던 state들
+User state를 제외한 나머지 state는 크게 필요하지 않아 보입니다. 확인 후 제거하시는 것을 추천합니다.
+
+### User
+
+- userId
+- username
+- password
+- email
+- isAdmin
+- token: reload 시 초기화되지 않도록 web storage에 저장해야 합니다. 현재는 session storage에 저장하고 있습니다.
+
+### session
+
+- sessionId
+- sessionName
+- date
