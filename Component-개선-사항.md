@@ -25,7 +25,7 @@ const UserListPage () => {
 
 현재는 Page 또는 컴포넌트 자체에 utils/authentication 내부 함수를 통해 권한을 확인하고 있습니다. util 함수를 직접 사용하는 것 대신 컴포넌트로 변환하여 관리 부탁드립니다.
 
-### 관련 PR: #28 [FEAT] User State 생성 및 적용
+### 관련 PR: [#28 [FEAT] User State 생성 및 적용](https://github.com/Pironeer-APP/Pironeer_Attend_Web_Client/pull/28)
 
 ```jsx
 // Bad
