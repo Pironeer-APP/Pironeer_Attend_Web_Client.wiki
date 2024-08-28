@@ -10,4 +10,4 @@ https://www.figma.com/design/FLz2p8cODnxQ7lU0PaOAau/%ED%94%BC%EB%A1%9C%EA%B7%B8%
 
 ### 노션 페이지
 
-[출석(WEB)](https://www.notion.so/WEB-544bf40b085841848aa17d29ea1d9e6a?pvs=21)](https://www.notion.so/WEB-544bf40b085841848aa17d29ea1d9e6a?pvs=21)
+[출석(WEB)](https://www.notion.so/WEB-544bf40b085841848aa17d29ea1d9e6a?pvs=21)
